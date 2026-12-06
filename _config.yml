@@ -1,7 +1,9 @@
 
 title: "Mohamed Alsaleh"
 description: "Transportation Engineer | Ph.D. Student at UIUC | Transportation Infrastructure, Pavement Engineering, and Traffic Safety"
+
 url: "https://mohamed-alsaleh.github.io"
+baseurl: "/mohamedalsaleh.github.io"
 
 timezone: America/Chicago
 
@@ -17,4 +19,3 @@ includes: ./_includes
 collections:
   projects:
     output: true
-
