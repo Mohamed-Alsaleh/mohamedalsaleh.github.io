@@ -1,12 +1,13 @@
+
 title: "Mohamed Alsaleh"
-description: "Transportation Engineer | M.S. Graduate, LSU"
+description: "Transportation Engineer | Ph.D. Student at UIUC | Transportation Infrastructure, Pavement Engineering, and Traffic Safety"
 url: "https://mohamed-alsaleh.github.io"
 
 timezone: America/Chicago
 
 author:
   name: "Mohamed Alsaleh"
-  email: "malsal7@lsu.edu"
+  email: "alsaleh4@illinois.edu"
   linkedin: "https://www.linkedin.com/in/mohamed-alsaleh"
 
 source: .
@@ -16,3 +17,4 @@ includes: ./_includes
 collections:
   projects:
     output: true
+
